@@ -1,5 +1,24 @@
 # De onde vêm os pacotes, preços e regras
 
+## Preços vigentes: tabela "Combos e Valores" de 08/12/2026
+
+Enviada pela Roseli. **Substitui os preços das seções abaixo** (mantidas como histórico de
+05/10). Saíram os pacotes "Pista 1 hora" e "Pista 2 horas".
+
+| Pacote (R$, separado → pacote) | Seg–Qui | Sexta | Sábado |
+|---|---|---|---|
+| Combo Aniversário | 613 → **521** | 653 → **555** | 713 → **606** |
+| Combo Festa | 708 → **602** | 748 → **636** | 808 → **687** |
+| Confraternização | 288 → **245** | 318 → **270** | 358 → **304** |
+| Happy Hour | 144 → **122** | 164 → **139** | 194 → **165** |
+| Happy Hour Turbo | 263 → **224** | 303 → **258** | 363 → **309** |
+| Só a pista (1 h) | **89** | **109** | **139** |
+
+A confirmar com a Roseli: na Confraternização o valor dos itens muda com o dia
+(199 / 209 / 219), diferente dos outros pacotes. Sinuca, karaokê e Kit Festa constam na
+tabela e ainda não estão no site.
+
+
 Conferido em **05/10/2026**. Se o cliente perguntar "de onde tiraram isso?", a resposta
 está aqui, com a captura de cada fonte. O teste `tests/unit/precos.test.ts` trava os
 valores: mudar preço no site sem atualizar o teste quebra o build.

@@ -18,7 +18,7 @@ export const FAQ_GERAL: Faq[] = [
   { q: 'Menores de idade podem entrar?', a: `Sim. ${RULES.minors}` },
   {
     q: 'Fliperama e sinuca estão inclusos no boliche?',
-    a: 'Não, são cobrados à parte. O fliperama funciona com fichas de valores variados e a sinuca tem valor conforme o dia. Os combos de festa já trazem 10 fichas de game, e todo pacote inclui uma partida de realidade virtual.',
+    a: 'Não, são cobrados à parte. O fliperama funciona com fichas de valores variados e a sinuca tem valor conforme o dia. Os combos de festa já trazem 10 fichas de game e a Confraternização traz 1 hora de sinuca.',
   },
   {
     q: 'Criança consegue jogar boliche?',
@@ -33,7 +33,7 @@ export const FAQ_GERAL: Faq[] = [
 export const FAQ_ANIVERSARIO: Faq[] = [
   {
     q: 'O que vem no Combo Aniversário?',
-    a: '2 horas de boliche, 100 salgados e 50 doces, 10 refris ou uma torre de 2,5 L de chopp, 10 fichas de game, 1 partida de realidade virtual para 2 e 2 entradas cortesia.',
+    a: '2 horas de boliche, 100 salgados e 50 doces, 10 refris ou 2 torres de chopp de 1,5 L, 10 fichas de game, 1 partida de realidade virtual para 2 e 2 entradas cortesia.',
   },
   { q: 'Aniversariante ganha alguma coisa?', a: RULES.birthday },
   { q: 'Posso levar o bolo?', a: `${RULES.noOutsideFood} Para a festa, o Strike tem kits com torta, doces e salgados — combine pelo WhatsApp.` },
@@ -67,7 +67,7 @@ export const FAQ_VR: Faq[] = [
   },
   {
     q: 'A realidade virtual está inclusa nos pacotes?',
-    a: 'Sim. Todos os pacotes de boliche trazem 1 partida de realidade virtual para 2 jogadores.',
+    a: 'Combo Aniversário, Combo Festa e Confraternização trazem 1 partida de realidade virtual para 2 jogadores. Os pacotes de Happy Hour não incluem.',
   },
   {
     q: 'Tem idade mínima? Quais jogos tem?',

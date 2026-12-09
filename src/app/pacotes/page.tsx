@@ -6,7 +6,7 @@ import { FAQ_GERAL } from '@/content/faq'
 export const metadata: Metadata = {
   title: 'Pacotes de boliche e preços',
   description:
-    'Pacotes de boliche do Strike Berlin com fritas, chopp, hambúrguer ou salgados e uma partida de realidade virtual. De segunda a quinta a partir de R$ 169.',
+    'Pacotes de boliche do Strike Berlin: Combo Aniversário, Combo Festa, Confraternização e Happy Hour. De segunda a quinta a partir de R$ 122.',
   alternates: { canonical: '/pacotes' },
 }
 
@@ -17,7 +17,7 @@ export default function Pacotes() {
         eyebrow="Pacotes e preços"
         title="Pista, petisco e chopp."
         accent="Já resolvido."
-        lead="Quatro pacotes, do casal à festa inteira. Todos com uma partida de realidade virtual para dois — e de segunda a quinta sai mais em conta."
+        lead="Cinco pacotes, do happy hour à festa inteira — e de segunda a quinta sai mais em conta."
         photo={{ src: '/img/bolas-coloridas.jpg', alt: 'Bolas de boliche coloridas no retorno da pista' }}
       />
       <section className="section section--night" aria-labelledby="pk-title">

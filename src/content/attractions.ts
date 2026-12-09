@@ -28,7 +28,7 @@ export const ATTRACTIONS: Attraction[] = [
     id: 'realidade-virtual',
     title: 'Realidade virtual',
     kicker: 'Partida para dois',
-    text: 'Coloca o óculos e cai dentro do jogo. Dá pra disputar com quem veio junto — e todo pacote já inclui uma partida.',
+    text: 'Coloca o óculos e cai dentro do jogo. Dá pra disputar com quem veio junto — e os combos de festa já incluem uma partida.',
     art: 'vr',
     href: '/realidade-virtual',
   },

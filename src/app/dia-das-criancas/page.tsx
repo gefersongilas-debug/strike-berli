@@ -24,7 +24,7 @@ const WHY = [
   { icon: Baby, title: 'Criança joga de verdade', text: 'Canaletas automáticas e lançador de bola: a bola não some na canaleta e todo mundo derruba pino.' },
   { icon: Ticket, title: 'Menor de 9 não paga entrada', text: RULES.kidsFree },
   { icon: Gamepad2, title: 'Fliperama e pelúcia', text: 'Air hockey, jogos eletrônicos e máquina de pelúcia pra levar lembrança.' },
-  { icon: Glasses, title: 'Realidade virtual', text: 'Todo pacote já traz uma partida de realidade virtual para dois.' },
+  { icon: Glasses, title: 'Realidade virtual', text: 'Os combos de festa já trazem uma partida de realidade virtual para dois.' },
   { icon: Utensils, title: 'Doce e salgado resolvidos', text: 'O Combo Aniversário vem com 100 salgados e 50 doces. Pros adultos, gastrobar com chopp.' },
   { icon: Sparkles, title: 'Climatizado e acessível', text: 'Ambiente climatizado, elevador e mesas e camarotes pra família inteira.' },
 ]
@@ -106,7 +106,7 @@ export default function DiaDasCriancas() {
           <SectionHead
             eyebrow="Quando vir"
             title="Feriado prolongado: escolha o seu dia."
-            lead="Preços da pista avulsa no site de reservas, por hora, para até 12 pessoas (mais a taxa do site)."
+            lead="Preços da pista avulsa, por hora, para até 12 pessoas (reservando online há taxa do site)."
           />
           <ul className="when" data-stagger>
             <li className="when__item">
@@ -143,7 +143,7 @@ export default function DiaDasCriancas() {
       <section className="section section--night" aria-labelledby="dc-pacotes">
         <div className="container">
           <SectionHead eyebrow="Pacotes" title="Combos pra festa da criançada." lead={RULES.combosWhatsapp} />
-          <Packages only={['aniversario', 'pista-1h', 'pista-2h']} />
+          <Packages only={['aniversario', 'festa']} />
         </div>
       </section>
 

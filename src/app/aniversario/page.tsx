@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 
 const WHY = [
   { icon: Baby, title: 'Criança joga de verdade', text: 'Canaletas automáticas e lançador de bola: a bola não some na canaleta e todo mundo derruba pino.' },
-  { icon: Glasses, title: 'Realidade virtual', text: 'Uma partida para dois já vem em todo pacote — pra criançada disputar quem joga primeiro.' },
+  { icon: Glasses, title: 'Realidade virtual', text: 'Uma partida para dois já vem nos combos de festa — pra criançada disputar quem joga primeiro.' },
   { icon: Gamepad2, title: 'Fliperama e air hockey', text: '10 fichas de game no Combo Aniversário e máquina de pelúcia pra levar lembrança.' },
   { icon: Utensils, title: 'Comida resolvida', text: '100 salgados, 50 doces e refri. Pros adultos, gastrobar com chopp e drinks.' },
   { icon: Cake, title: 'Kit com torta', text: 'Também tem kits com torta, doces e salgados. A gente conversa o formato certo pra sua festa.' },
@@ -84,7 +84,7 @@ export default function Aniversario() {
               De segunda a quinta, a pista é da família.
             </h2>
             <p className="lead-light" data-reveal>
-              Sábado lota e as datas acabam rápido. No meio da semana o Combo Aniversário sai a partir de R$ 459, a casa está
+              Sábado lota e as datas acabam rápido. No meio da semana o Combo Aniversário sai a partir de R$ 521, a casa está
               mais tranquila e a criançada joga sem fila.
             </p>
             <div className="btn-row" data-reveal>
