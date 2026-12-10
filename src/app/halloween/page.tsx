@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 
 const WHY = [
   { icon: Moon, title: 'Pista neon', text: 'As pistas acendem em azul neon: o clima de Halloween já vem de fábrica.' },
-  { icon: Glasses, title: 'Realidade virtual', text: 'Coloca o óculos e cai dentro do jogo. Todo pacote traz uma partida para dois.' },
+  { icon: Glasses, title: 'Realidade virtual', text: 'Coloca o óculos e cai dentro do jogo. Os combos de festa trazem uma partida para dois.' },
   { icon: Ghost, title: 'Vem fantasiado', text: 'Não é obrigatório — mas strike fantasiado de vampiro é outro nível.' },
   { icon: Users, title: 'Turma inteira', text: 'Até 12 pessoas por pista, sinuca, fliperama, karaokê e gastrobar pra quem reveza.' },
 ]

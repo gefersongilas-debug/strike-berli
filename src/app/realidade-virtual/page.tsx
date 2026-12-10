@@ -8,14 +8,14 @@ import { FAQ_VR } from '@/content/faq'
 export const metadata: Metadata = {
   title: 'Realidade virtual em São Leopoldo',
   description:
-    'Realidade virtual no Strike Berlin, no Centro de São Leopoldo: partida para dois jogadores, junto com boliche, fliperama, sinuca e gastrobar. Todo pacote inclui uma partida.',
+    'Realidade virtual no Strike Berlin, no Centro de São Leopoldo: partida para dois jogadores, junto com boliche, fliperama, sinuca e gastrobar. Os combos de festa incluem uma partida.',
   alternates: { canonical: '/realidade-virtual' },
 }
 
 const STEPS = [
   { icon: Glasses, title: 'Coloca o óculos', text: 'Coloca o óculos e o salão some: você está dentro do jogo.' },
   { icon: Swords, title: 'Joga a dois', text: 'A partida é para 2 jogadores: dá pra disputar com quem veio junto.' },
-  { icon: Ticket, title: 'Já vem no pacote', text: 'Todo pacote de boliche traz 1 partida de realidade virtual para dois.' },
+  { icon: Ticket, title: 'Já vem no pacote', text: 'Combo Aniversário, Combo Festa e Confraternização trazem 1 partida para dois.' },
 ]
 
 export default function RealidadeVirtual() {

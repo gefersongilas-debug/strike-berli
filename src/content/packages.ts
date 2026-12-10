@@ -1,10 +1,8 @@
 /**
  * Pacotes e preços.
  *
- * Fontes, conferidas em 05/10/2026 (tests/unit/precos.test.ts trava estes valores):
- * - Combos: site antigo strikeberlin.com.br (GreatPages). O Eleven Tickets não vende
- *   combo ("Consulta de combos somente pelo WhatsApp").
- * - Pista avulsa: Eleven Tickets, 1 hora de boliche por pista, sem a taxa do site.
+ * Fonte: tabela "Combos e Valores" enviada pela Roseli em 08/12/2026 (combos e pista).
+ * tests/unit/precos.test.ts trava estes valores; detalhes em docs/FONTES-PRECOS.md.
  * Mudou preço? Atualize aqui E no teste, citando a fonte e a data.
  *
  * Nomes dos combos: os da Strike (Kétlen, grupo de WhatsApp, 16/11/2026). O de salgados
@@ -39,47 +37,21 @@ export interface Package {
 
 export const PACKAGES: Package[] = [
   {
-    id: 'pista-1h',
-    name: 'Pista 1 hora',
-    idealFor: 'Casal, amigos ou família pequena',
-    items: ['1 hora de boliche', '1 fritas 500 g', '1,5 L de chopp ou 4 refris lata', '1 partida de realidade virtual para 2'],
-    prices: {
-      semana: { from: 198, to: 169 },
-      sexta: { from: 218, to: 189 },
-      sabado: { from: 248, to: 209 },
-    },
-    hours: 1,
-    extrasLabel: 'Fritas, bebida e realidade virtual',
-  },
-  {
-    id: 'pista-2h',
-    name: 'Pista 2 horas',
-    idealFor: 'A turma inteira jogando sem pressa',
-    items: ['2 horas de boliche', '1 fritas 500 g', '2,5 L de chopp ou 6 refris lata', '1 partida de realidade virtual para 2'],
-    prices: {
-      semana: { from: 307, to: 239 },
-      sexta: { from: 347, to: 279 },
-      sabado: { from: 407, to: 339 },
-    },
-    hours: 2,
-    extrasLabel: 'Fritas, bebida e realidade virtual',
-  },
-  {
     id: 'aniversario',
     name: 'Combo Aniversário',
     idealFor: 'Aniversário e confraternização',
     items: [
       '2 horas de boliche',
       '100 salgados e 50 doces',
-      '10 refris ou torre de 2,5 L de chopp Imigração',
+      '10 refris ou 2 torres de chopp Imigração de 1,5 L',
       '10 fichas de game',
       '1 partida de realidade virtual para 2',
       '2 entradas cortesia',
     ],
     prices: {
-      semana: { from: 553, to: 459 },
-      sexta: { from: 593, to: 499 },
-      sabado: { from: 653, to: 549 },
+      semana: { from: 613, to: 521 },
+      sexta: { from: 653, to: 555 },
+      sabado: { from: 713, to: 606 },
     },
     hours: 2,
     extrasLabel: 'Salgados, doces, bebida, fichas, VR e 2 entradas',
@@ -92,32 +64,84 @@ export const PACKAGES: Package[] = [
     idealFor: 'Happy hour e turma de amigos',
     items: [
       '2 horas de boliche',
-      '10 hambúrgueres (carne ou frango) e 2 fritas 500 g',
-      '10 refris ou torre de 2,5 L de chopp Imigração',
+      '10 hambúrgueres (carne ou frango) com fritas',
+      '10 refris ou 2 torres de chopp Imigração de 1,5 L',
       '10 fichas de game',
       '1 partida de realidade virtual para 2',
       '2 entradas cortesia',
     ],
     prices: {
-      semana: { from: 716, to: 599 },
-      sexta: { from: 756, to: 649 },
-      sabado: { from: 816, to: 699 },
+      semana: { from: 708, to: 602 },
+      sexta: { from: 748, to: 636 },
+      sabado: { from: 808, to: 687 },
     },
     hours: 2,
     extrasLabel: 'Hambúrgueres, fritas, bebida, fichas, VR e 2 entradas',
   },
+  {
+    id: 'confraternizacao',
+    name: 'Confraternização',
+    idealFor: 'Equipe, turma ou família',
+    items: [
+      '1 hora de boliche',
+      '1 fritas média ou 1 porção de mini pastéis (25 un)',
+      '4 refris ou 1 torre de chopp Imigração de 1,5 L',
+      '1 partida de realidade virtual para 2',
+      '1 hora de sinuca',
+      '2 entradas cortesia',
+    ],
+    prices: {
+      semana: { from: 288, to: 245 },
+      sexta: { from: 318, to: 270 },
+      sabado: { from: 358, to: 304 },
+    },
+    hours: 1,
+    extrasLabel: 'Petisco, bebida, VR, sinuca e 2 entradas',
+  },
+  {
+    id: 'happy-hour',
+    name: 'Happy Hour',
+    idealFor: 'Fim de expediente com os amigos',
+    items: [
+      '1 hora de boliche',
+      '1 torre de chopp Imigração de 1,5 L',
+    ],
+    prices: {
+      semana: { from: 144, to: 122 },
+      sexta: { from: 164, to: 139 },
+      sabado: { from: 194, to: 165 },
+    },
+    hours: 1,
+    extrasLabel: 'Torre de chopp 1,5 L',
+  },
+  {
+    id: 'happy-hour-turbo',
+    name: 'Happy Hour Turbo',
+    idealFor: 'Mais tempo de pista e mais chopp',
+    items: [
+      '2 horas de boliche',
+      '1 torre de chopp Imigração de 2,5 L',
+    ],
+    prices: {
+      semana: { from: 263, to: 224 },
+      sexta: { from: 303, to: 258 },
+      sabado: { from: 363, to: 309 },
+    },
+    hours: 2,
+    extrasLabel: 'Torre de chopp 2,5 L',
+  },
 ]
 
-/** Pista avulsa (1 hora, até 12 pessoas) no Eleven Tickets. A taxa do site é 10% à parte. */
-export const LANE_PRICES: Record<DayKey, number> = { semana: 79, sexta: 99, sabado: 129 }
+/** Pista avulsa (1 hora, até 12 pessoas), tabela de 08/12/2026. A taxa do site de reservas é 10% à parte. */
+export const LANE_PRICES: Record<DayKey, number> = { semana: 89, sexta: 109, sabado: 139 }
 export const LANE_FEE_PCT = 10
 export const PEOPLE_PER_LANE = 12
 export const LANES = 4
 
 /**
- * Quebra do preço "de": a pista (preço do Eleven Tickets × horas) + o valor cheio dos
- * itens. O valor dos itens não muda com o dia — o teste confere —, o que mostra que o
- * "de" do site atual é exatamente 1 pista + itens.
+ * Quebra do preço "de" (o "separado" da tabela): pista × horas + o restante, que são os
+ * itens. Nos combos o valor dos itens não muda com o dia; na Confraternização muda
+ * (199 / 209 / 219), conforme a tabela — a confirmar com a Roseli.
  */
 export function priceBreakdown(p: Package, day: DayKey) {
   const lane = LANE_PRICES[day] * p.hours

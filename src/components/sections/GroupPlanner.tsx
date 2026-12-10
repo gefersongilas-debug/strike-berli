@@ -120,7 +120,7 @@ export function GroupPlanner() {
           </div>
         </dl>
         <p className="planner__fine">
-          Estimativa com a pista avulsa do site de reservas ({brl(LANE_PRICES[day])} a hora, mais {LANE_FEE_PCT}% de taxa do
+          Estimativa com a pista avulsa ({brl(LANE_PRICES[day])} a hora, mais {LANE_FEE_PCT}% de taxa do
           site). Menores de 9 anos não pagam entrada. Comida e bebida entram na proposta: os combos são fechados pelo
           WhatsApp.
         </p>

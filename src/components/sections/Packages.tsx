@@ -77,9 +77,9 @@ export function Packages({
               Só a pista: <strong className="lane-only__price">{brl(LANE_PRICES[day])}</strong> a hora
             </p>
             <p className="lane-only__text">
-              1 pista para até {PEOPLE_PER_LANE} pessoas, sem comida e bebida, reservando online ({dayLabel.toLowerCase()},
-              mais {LANE_FEE_PCT}% de taxa do site). Os pacotes abaixo são essa mesma pista com comida, bebida e
-              realidade virtual, mais baratos do que comprar tudo separado.
+              1 pista para até {PEOPLE_PER_LANE} pessoas, sem comida e bebida ({dayLabel.toLowerCase()},
+              reservando online tem {LANE_FEE_PCT}% de taxa do site). Os pacotes abaixo juntam a pista com bebida e, conforme o
+              pacote, comida e atrações, mais baratos do que comprar tudo separado.
             </p>
           </div>
           <ReserveButton id="pacotes-so-pista" variant="secondary">
@@ -120,7 +120,7 @@ export function Packages({
                 <div>
                   <dt>
                     Pista {p.hours === 1 ? '1 hora' : `${p.hours} horas`}
-                    <small>preço do site de reservas</small>
+                    <small>preço da pista avulsa</small>
                   </dt>
                   <dd>{brl(b.lane)}</dd>
                 </div>
@@ -161,7 +161,8 @@ export function Packages({
       <p className="pkgs__note">
         Cada pacote é para 1 pista, que recebe até {PEOPLE_PER_LANE} pessoas jogando. A comida e a bebida são as
         quantidades listadas em cada pacote; para grupo maior, o atendimento ajusta pelo WhatsApp. A entrada é à parte:
-        R$ 10 por pessoa, com água; menores de 9 anos não pagam e os combos trazem 2 entradas cortesia. A reserva pelo
+        R$ 10 por pessoa, com água; menores de 9 anos não pagam. Combo Aniversário,
+        Combo Festa e Confraternização trazem 2 entradas cortesia. A reserva pelo
         WhatsApp é confirmada com 50% antecipado.
       </p>
     </div>

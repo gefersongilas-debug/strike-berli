@@ -114,7 +114,7 @@ export default function Home() {
           <SectionHead
             eyebrow="Pacotes"
             title="Escolha o dia. O preço acompanha."
-            lead="Todo pacote já vem com uma partida de realidade virtual para dois. De segunda a quinta sai mais em conta."
+            lead="Do happy hour à festa de aniversário. De segunda a quinta sai mais em conta."
           />
           <Packages />
         </div>
